@@ -18,7 +18,7 @@ input:not([type=checkbox]),select{border:1.5px solid #a5bfce;background:#d4e4ed;
 .meal-stack{display:grid;gap:14px}.meal-group{background:#f2f7fb;border:1px solid #b9cfdd;border-radius:22px;padding:14px}.meal-group h3{display:flex;align-items:center;gap:9px;margin:0 0 12px;font-size:19px}.meal-symbol{display:grid;place-items:center;width:32px;height:32px;background:#dce9f1;border-radius:10px;color:#416e9b}.meal-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;align-items:start}.meal-pair.single{grid-template-columns:1fr}.meal-pair .tile{border-radius:15px;min-width:0;padding:12px}.measure-hint{display:block;margin-top:6px;font-size:11px}.meal-pair .meal-actions button{width:100%;flex-basis:100%;font-size:12px;padding:10px 5px}.meal-pair .tile strong{font-size:25px}@media(max-width:360px){.meal-group{padding:9px}.meal-pair .tile{padding:8px}} 
 .report-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.report-head h2{margin:0}.report-export{background:#176c72;color:white;font-weight:700;padding:13px 18px}.report-kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0}.report-kpi{background:#fff;border:1px solid #c4d8e3;border-radius:17px;padding:15px;min-width:0}.report-kpi b{display:block;font-size:28px;color:#176c72;margin:7px 0}.report-kpi small{font-size:12px}.report-scroll{overflow-x:auto}.report-table{border-collapse:collapse;width:100%;font-size:13px;text-align:center;min-width:650px}.report-table th{background:#e0edf3;color:#23435b;padding:10px 6px}.report-table td{border-bottom:1px solid #d9e5eb;padding:10px 5px;white-space:nowrap}.report-table td button{padding:5px;background:transparent;color:#23435b;font-weight:700}.report-table td small{display:block;font-size:10px;color:#526b83}.report-table tbody tr:nth-child(even){background:#f4f8fa}.report-summary{min-width:0}.report-summary td:first-child,.report-summary th:first-child{text-align:right}.report-summary td{padding:10px 4px}.report-meta{font-size:13px;color:#526b83;overflow-wrap:anywhere}.print-only{display:none}.report-chart svg{max-height:330px}.report-chart .row{gap:10px}.report-title{font-size:22px;margin:0 0 8px}.report-section-title{font-size:18px;margin:0 0 12px}.report-kpi span{font-size:11px;color:#526b83}.report-table .skip-cell{color:#657b8c;font-size:11px}
 @media print{@page{size:A4 landscape;margin:12mm}html,body{background:white!important;color:#18364b!important;font-size:11px!important}main{max-width:none!important;padding:0!important}header,nav,#welcome,#syncMsg,main>p.notice,.period-panel,.report-head,dialog,.screen-only{display:none!important}.print-only{display:block!important}#screen{display:block!important}.report-kpis{grid-template-columns:repeat(4,1fr);gap:8px}.report-kpi{padding:10px;break-inside:avoid}.report-kpi b{font-size:23px}.panel{background:white!important;box-shadow:none!important;border:1px solid #c6d6df;margin:10px 0;padding:12px}.report-scroll{overflow:visible}.report-table{min-width:0!important;font-size:10px;table-layout:fixed}.report-table th,.report-table td{padding:7px 3px;white-space:normal}.report-table thead{display:table-header-group}.report-table tr{break-inside:avoid}.report-table td button{padding:0!important;font-size:inherit}.report-chart,.report-summary-panel{break-inside:avoid}.report-chart svg{max-height:180px}.report-section-title{break-after:avoid}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}.report-daily{break-inside:auto}.report-daily .report-section-title{break-after:avoid}}
-#scanDialog video{width:100%;display:block;border-radius:14px} .scan-view{position:relative;overflow:hidden;border-radius:14px;background:#152c39}.scan-guide{position:absolute;left:10%;right:10%;top:32%;bottom:32%;border:2px solid #a1f1df;border-radius:12px;box-shadow:0 0 0 200px #0005;pointer-events:none}#scanStatus{line-height:1.6}#scanCandidate{font-size:30px;text-align:center;color:#176c72;font-weight:800}</style><main><header><div><h1 dir="ltr">Glucose Monitor</h1><small>قياسات السكر • متابعة يومية · V29</small></div></header><section id="authPanel" class="panel"><div class="auth-brand"><div class="auth-logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2C9 7 4 11 4 15a8 8 0 0 0 16 0c0-4-5-8-8-13Z"/><path d="M6 15h3l2-4 3 7 2-3h2"/></svg></div><strong>Glucose Monitor</strong><p>متابعة قياسات السكر اليومية</p></div><hr class="auth-divider"><h2 id="authTitle">تسجيل الدخول</h2><form id="authForm"><div id="nameWrap" hidden><label>الاسم</label><input id="authName" autocomplete="name"></div><label id="emailLabel" for="authEmail">البريد الإلكتروني</label><div class="auth-field"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3 7 9 6 9-6"/></svg><input id="authEmail" autocapitalize="none" spellcheck="false" name="username" type="email" autocomplete="username" required></div><div id="currentWrap" hidden><label>كلمة المرور</label><div class="auth-field"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><input id="currentPass" type="password" autocomplete="current-password"><button type="button" class="auth-eye" aria-label="إظهار كلمة المرور" onclick="let f=document.getElementById('currentPass');let show=f.type==='password';f.type=show?'text':'password';this.setAttribute('aria-label',show?'إخفاء كلمة المرور':'إظهار كلمة المرور');this.setAttribute('aria-pressed',String(show))"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></button></div></div><div id="passWrap"><label id="passwordLabel" for="authPass">كلمة المرور</label><div class="auth-field"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><input id="authPass" name="password" type="password" autocomplete="current-password" required><button type="button" class="auth-eye" aria-label="إظهار كلمة المرور" onclick="let f=document.getElementById('authPass');let show=f.type==='password';f.type=show?'text':'password';this.setAttribute('aria-label',show?'إخفاء كلمة المرور':'إظهار كلمة المرور');this.setAttribute('aria-pressed',String(show))"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></button></div></div><div id="confirmWrap" hidden><label>تأكيد كلمة المرور الجديدة</label><div class="auth-field"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><input id="authConfirm" type="password" autocomplete="new-password"><button type="button" class="auth-eye" aria-label="إظهار كلمة المرور" onclick="let f=document.getElementById('authConfirm');let show=f.type==='password';f.type=show?'text':'password';this.setAttribute('aria-label',show?'إخفاء كلمة المرور':'إظهار كلمة المرور');this.setAttribute('aria-pressed',String(show))"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></button></div></div><label class="remember-note" id="rememberWrap"><input type="checkbox" id="rememberLogin"><span>تذكر كلمة المرور</span></label><button class="primary" id="authSubmit">دخول</button></form><div class="row" id="authLinks"><button onclick="authMode('forgot')">نسيت كلمة المرور</button><button id="backToLogin" hidden onclick="authMode('login')">العودة</button></div><p id="authMsg" role="status">جاري الاتصال...</p></section><nav hidden><button aria-current="page" onclick="go('home')"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-7 9 7v11h-6v-7H9v7H3z"/></svg><span>الرئيسية</span></button><button onclick="go('history')"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V4m0 16h16M8 16v-5m5 5V7m5 9v-8"/></svg><span>السجل والإحصائيات</span></button><button onclick="go('settings')"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M19 5l-2 2M7 17l-2 2"/><circle cx="12" cy="12" r="8"/></svg><span>الإعدادات</span></button></nav><div id="welcome" hidden role="status"></div><section id="screen" hidden></section><p id="syncMsg" role="status"></p><p class="notice">القياسات مرتبطة بحسابك • المؤقتات على هذا الجهاز فقط</p></main><dialog id="settingsDialog"><h2>الإعدادات</h2><div id="soundControl"></div><button class="primary" onclick="beep(true)">تجربة صوت التنبيه</button><button onclick="$('settingsDialog').close()">إغلاق</button></dialog><dialog id="dlg"><div id="entryActions"></div><form id="form"><h2 id="entryTitle"></h2><label>القراءة (mg/dL)</label><button type="button" class="primary" onclick="openScan()" style="margin:6px 0 10px">▣ مسح القراءة بالكاميرا</button><input id="val" type="number" min="1" max="1000" required style="width:100%;font-size:26px"><label>التاريخ</label><input id="day" type="date" required><label>الوقت</label><input id="clock" type="time" required><button class="primary">حفظ القياس</button><button type="button" onclick="dlg.close()">إلغاء</button></form></dialog><dialog id="mealDialog"><form onsubmit="event.preventDefault();saveTimer()"><h2 id="mealTitle"></h2><input id="mealType" type="hidden"><label>وقت بداية الوجبة / الصيام</label><input id="mealStart" type="datetime-local" required><p id="mealError" class="notice"></p><button class="primary">حفظ وبدء المؤقت</button><button type="button" onclick="document.getElementById('mealDialog').close()">إلغاء</button></form></dialog><dialog id="scanDialog"><h2>مسح قياس السكر</h2><p>وجّه الكاميرا إلى رقم السكر فقط داخل الإطار. تأكد أن الجهاز يعرض mg/dL. ستظهر أول قراءة مباشرة. قارن الرقم بشاشة جهاز السكر ثم اضغط تأكيد الرقم.</p><div class="scan-view"><video id="scanVideo" autoplay muted playsinline></video><div class="scan-guide"></div></div><p id="scanStatus" role="status"></p><div id="scanCandidate" dir="ltr"></div><button id="scanAccept" class="primary" type="button" hidden>تأكيد الرقم</button><button id="scanRetry" type="button" onclick="openScan()" hidden>إعادة المسح</button><button type="button" onclick="closeScan()">إلغاء</button></dialog><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script>
+#scanDialog video{width:100%;display:block;border-radius:14px} .scan-view{position:relative;overflow:hidden;border-radius:14px;background:#152c39}.scan-guide{position:absolute;left:10%;right:10%;top:32%;bottom:32%;border:2px solid #a1f1df;border-radius:12px;box-shadow:0 0 0 200px #0005;pointer-events:none}#scanStatus{line-height:1.6}#scanCandidate{font-size:30px;text-align:center;color:#176c72;font-weight:800}#scanEvidence[hidden],#scanView[hidden]{display:none!important}</style><main><header><div><h1 dir="ltr">Glucose Monitor</h1><small>قياسات السكر • متابعة يومية · V30</small></div></header><section id="authPanel" class="panel"><div class="auth-brand"><div class="auth-logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2C9 7 4 11 4 15a8 8 0 0 0 16 0c0-4-5-8-8-13Z"/><path d="M6 15h3l2-4 3 7 2-3h2"/></svg></div><strong>Glucose Monitor</strong><p>متابعة قياسات السكر اليومية</p></div><hr class="auth-divider"><h2 id="authTitle">تسجيل الدخول</h2><form id="authForm"><div id="nameWrap" hidden><label>الاسم</label><input id="authName" autocomplete="name"></div><label id="emailLabel" for="authEmail">البريد الإلكتروني</label><div class="auth-field"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3 7 9 6 9-6"/></svg><input id="authEmail" autocapitalize="none" spellcheck="false" name="username" type="email" autocomplete="username" required></div><div id="currentWrap" hidden><label>كلمة المرور</label><div class="auth-field"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><input id="currentPass" type="password" autocomplete="current-password"><button type="button" class="auth-eye" aria-label="إظهار كلمة المرور" onclick="let f=document.getElementById('currentPass');let show=f.type==='password';f.type=show?'text':'password';this.setAttribute('aria-label',show?'إخفاء كلمة المرور':'إظهار كلمة المرور');this.setAttribute('aria-pressed',String(show))"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></button></div></div><div id="passWrap"><label id="passwordLabel" for="authPass">كلمة المرور</label><div class="auth-field"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><input id="authPass" name="password" type="password" autocomplete="current-password" required><button type="button" class="auth-eye" aria-label="إظهار كلمة المرور" onclick="let f=document.getElementById('authPass');let show=f.type==='password';f.type=show?'text':'password';this.setAttribute('aria-label',show?'إخفاء كلمة المرور':'إظهار كلمة المرور');this.setAttribute('aria-pressed',String(show))"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></button></div></div><div id="confirmWrap" hidden><label>تأكيد كلمة المرور الجديدة</label><div class="auth-field"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><input id="authConfirm" type="password" autocomplete="new-password"><button type="button" class="auth-eye" aria-label="إظهار كلمة المرور" onclick="let f=document.getElementById('authConfirm');let show=f.type==='password';f.type=show?'text':'password';this.setAttribute('aria-label',show?'إخفاء كلمة المرور':'إظهار كلمة المرور');this.setAttribute('aria-pressed',String(show))"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></button></div></div><label class="remember-note" id="rememberWrap"><input type="checkbox" id="rememberLogin"><span>تذكر كلمة المرور</span></label><button class="primary" id="authSubmit">دخول</button></form><div class="row" id="authLinks"><button onclick="authMode('forgot')">نسيت كلمة المرور</button><button id="backToLogin" hidden onclick="authMode('login')">العودة</button></div><p id="authMsg" role="status">جاري الاتصال...</p></section><nav hidden><button aria-current="page" onclick="go('home')"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-7 9 7v11h-6v-7H9v7H3z"/></svg><span>الرئيسية</span></button><button onclick="go('history')"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V4m0 16h16M8 16v-5m5 5V7m5 9v-8"/></svg><span>السجل والإحصائيات</span></button><button onclick="go('settings')"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M19 5l-2 2M7 17l-2 2"/><circle cx="12" cy="12" r="8"/></svg><span>الإعدادات</span></button></nav><div id="welcome" hidden role="status"></div><section id="screen" hidden></section><p id="syncMsg" role="status"></p><p class="notice">القياسات مرتبطة بحسابك • المؤقتات على هذا الجهاز فقط</p></main><dialog id="settingsDialog"><h2>الإعدادات</h2><div id="soundControl"></div><button class="primary" onclick="beep(true)">تجربة صوت التنبيه</button><button onclick="$('settingsDialog').close()">إغلاق</button></dialog><dialog id="dlg"><div id="entryActions"></div><form id="form"><h2 id="entryTitle"></h2><label>القراءة (mg/dL)</label><button type="button" class="primary" onclick="openScan()" style="margin:6px 0 10px">▣ مسح القراءة بالكاميرا</button><input id="val" type="number" min="1" max="1000" required style="width:100%;font-size:26px"><label>التاريخ</label><input id="day" type="date" required><label>الوقت</label><input id="clock" type="time" required><button class="primary">حفظ القياس</button><button type="button" onclick="dlg.close()">إلغاء</button></form></dialog><dialog id="mealDialog"><form onsubmit="event.preventDefault();saveTimer()"><h2 id="mealTitle"></h2><input id="mealType" type="hidden"><label>وقت بداية الوجبة / الصيام</label><input id="mealStart" type="datetime-local" required><p id="mealError" class="notice"></p><button class="primary">حفظ وبدء المؤقت</button><button type="button" onclick="document.getElementById('mealDialog').close()">إلغاء</button></form></dialog><dialog id="scanDialog"><h2>مسح قياس السكر</h2><p>وجّه الكاميرا إلى رقم السكر فقط داخل الإطار. تأكد أن الجهاز يعرض mg/dL. قرّب الأرقام فقط داخل الإطار وثبّت الهاتف. لن يظهر الرقم حتى تتطابق قراءات متعددة.</p><div class="scan-view" id="scanView"><video id="scanVideo" autoplay muted playsinline></video><div class="scan-guide"></div></div><img id="scanEvidence" alt="صورة الرقم الملتقط للمراجعة" style="display:block;width:100%;max-height:180px;object-fit:contain;border-radius:12px;margin:8px 0" hidden><p id="scanStatus" role="status"></p><div id="scanCandidate" dir="ltr"></div><button id="scanAccept" class="primary" type="button" hidden>تأكيد الرقم</button><button id="scanRetry" type="button" onclick="openScan()" hidden>إعادة المسح</button><button type="button" onclick="closeScan()">إلغاء</button></dialog><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script>
 const names=['صائم','بعد الفطور','بعد الغداء','بعد العشاء','قبل الفطور','قبل الغداء','قبل العشاء'],en=['Fasting','After Breakfast','After Lunch','After Dinner','Before Breakfast','Before Lunch','Before Dinner'],colors=['#40cbb5','#629ef4','#e3a34f','#ad8af2','#2769a1','#a66b19','#7654a5'];const $=id=>document.getElementById(id);function load(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}}function store(k,v){try{if(k==='gm.records'||k==='gm.skipped')return;if(k==='gm.timers'){if(activeUser)localStorage.setItem(k+'.'+activeUser,JSON.stringify(v));return}localStorage.setItem(k,JSON.stringify(v))}catch{}}let skipped=[];let records=[],timers=[],sound=load('gm.sound',true),page='home',idx=0,from='',to='',ctx;function date(d=new Date()){return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`}function beep(long=false){if(!sound)return;try{ctx??=new(window.AudioContext||window.webkitAudioContext)();ctx.resume();let o=ctx.createOscillator(),g=ctx.createGain();o.frequency.value=long?880:620;g.gain.setValueAtTime(.07,ctx.currentTime);g.gain.exponentialRampToValueAtTime(.001,ctx.currentTime+(long?.7:.12));o.connect(g);g.connect(ctx.destination);o.start();o.stop(ctx.currentTime+(long?.7:.12))}catch{}}document.addEventListener('click',e=>{if(e.target.closest('button'))beep()},true);function toggleSound(){sound=!sound;store('gm.sound',sound);if($('settingsDialog').open)drawSettings();if(page==='settings')renderInlineSound()}function theme(t){document.body.dataset.theme=t;store('gm.theme',t)}theme('medium');function go(p){page=p;document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-current',b.getAttribute('onclick')===`go('${p}')`?'page':'false'));render()}function entry(i,d=date()){idx=i;let r=records.find(x=>x.type===i&&x.date===d);$('entryTitle').textContent=names[i]+' • '+en[i];$('val').value=r?.value??'';$('day').value=d;$('clock').value=r?.time??new Date().toTimeString().slice(0,5);drawEntryActions();$('dlg').showModal();prewarmScan()}$('form').onsubmit=e=>{e.preventDefault();let d=$('day').value;records=records.filter(x=>!(x.type===idx&&x.date===d));skipped=skipped.filter(x=>!(x.type===idx&&x.date===d));store('gm.skipped',skipped);records.push({type:idx,date:d,time:$('clock').value,value:Number($('val').value)});store('gm.records',records);$('dlg').close();if(idx>0&&idx<4){let t=timers.find(x=>x.type===idx);if(t&&date(new Date(t.due??t.end))===d&&new Date(d+'T'+$('clock').value).getTime()>=(t.due??t.end))timers=timers.filter(x=>x!==t)}else if(idx===0){timers=timers.filter(x=>!(x.type===0&&date(new Date(x.end))===d))}store('gm.timers',timers);render()};function filtered(){return records.filter(x=>(!from||x.date>=from)&&(!to||x.date<=to)).sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time))}function range(n){let d=new Date();d.setDate(d.getDate()-n+1);from=n?date(d):'';to=n?date():'';render()}function filters(){let d7=new Date(),d30=new Date();d7.setDate(d7.getDate()-6);d30.setDate(d30.getDate()-29);let selected=!from&&!to?0:to===date()&&from===date(d7)?7:to===date()&&from===date(d30)?30:-1;return `<div class="panel period-panel"><div class="period-heading"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v5M17 3v5M3 10h18"/></svg><b>الفترة الزمنية</b></div><div class="period-options">${[[7,'7 أيام'],[30,'30 يومًا'],[0,'الكل']].map(([n,t])=>`<button aria-pressed="${selected===n}" onclick="range(${n})">${t}</button>`).join('')}</div><div class="date-grid"><div><label for="filterFrom">من</label><input id="filterFrom" type="date" value="${from}" onchange="from=this.value;render()"></div><div><label for="filterTo">إلى</label><input id="filterTo" type="date" value="${to}" onchange="to=this.value;render()"></div></div></div>`}function graph(r){if(!r.length)return '<p class="muted">لا توجد قراءات بعد.</p>';let ds=[...new Set(r.map(x=>x.date))].sort(),max=Math.ceil(Math.max(...r.map(x=>x.value))/50)*50;let s=names.map((n,i)=>{let p=r.filter(x=>x.type===i).sort((a,b)=>a.date.localeCompare(b.date)).map(x=>[42+ds.indexOf(x.date)*275/Math.max(1,ds.length-1),145-x.value/max*120]);return `<polyline points="${p.map(a=>a.join(',')).join(' ')}" stroke="${colors[i]}" stroke-width="2.5" fill="none"/>${p.map(a=>`<circle cx="${a[0]}" cy="${a[1]}" r="4" fill="${colors[i]}"/>`).join('')}`}).join('');return `<svg viewBox="0 0 335 180" dir="ltr">${[0,1,2,3,4].map(i=>`<line x1="40" x2="320" y1="${25+i*30}" y2="${25+i*30}" stroke="currentColor" opacity=".15"/><text x="2" y="${29+i*30}" font-size="10" fill="currentColor">${Math.round(max*(1-i/4))}</text>`).join('')}${s}<text x="40" y="166" font-size="9" fill="currentColor">${ds[0]}</text>${ds.length>1?`<text x="260" y="166" font-size="9" fill="currentColor">${ds.at(-1)}</text>`:''}</svg><div class="row">${names.map((n,i)=>`<small><span style="color:${colors[i]}">●</span> ${n}</small>`).join('')}</div>`}function localStamp(d){return date(d)+'T'+d.toTimeString().slice(0,5)}function start(i,edit=false){let t=timers.find(x=>x.type===i);$('mealType').value=i;$('mealTitle').textContent=i===0?'وقت آخر تناول للطعام':'بداية '+['','الفطور','الغداء','العشاء'][i];$('mealStart').value=localStamp(new Date(edit&&t?(t.start??t.end-(i===0?8:2)*3600000):Date.now()));$('mealDialog').showModal()}function saveTimer(){let i=Number($('mealType').value),v=new Date($('mealStart').value).getTime();if(!Number.isFinite(v)||v>Date.now()+60000){$('mealError').textContent='اختر وقت بداية صحيحًا غير مستقبلي';return}let due=v+(i===0?8:2)*3600000;skipped=skipped.filter(x=>!(x.type===i&&x.date===date(new Date(v))));store('gm.skipped',skipped);timers=timers.filter(t=>t.type!==i);timers.push({type:i,start:v,due,end:due,done:false});store('gm.timers',timers);$('mealDialog').close();render();tick()}function cancel(i){timers=timers.filter(t=>t.type!==i);store('gm.timers',timers);render()}function snooze(i){let t=timers.find(x=>x.type===i);if(!t)return;t.end=Date.now()+300000;t.done=false;store('gm.timers',timers);render()}function isSkipped(i,d=date()){return skipped.some(x=>x.type===i&&x.date===d)}function skip(i){if(records.some(x=>x.type===i&&x.date===date())){alert('يوجد قياس مسجل لهذه الوجبة.');return}if(isSkipped(i)){skipped=skipped.filter(x=>!(x.type===i&&x.date===date()))}else{skipped.push({type:i,date:date()});timers=timers.filter(t=>!(t.type===i&&date(new Date(t.start??t.end))===date()));store('gm.timers',timers)}store('gm.skipped',skipped);render()}function actions(i,d=date(),inside=false){let t=timers.find(x=>x.type===i),r=records.find(x=>x.type===i&&x.date===d);return `<div class="meal-actions">${t?`<strong class="countdown" data-timer="${i}" dir="ltr">${remaining(t)}</strong><small>موعد القياس: ${new Date(t.due??t.end).toLocaleString('ar-SA',{calendar:'gregory'})}</small>`:''}<div class="row">${!inside?`<button class="primary" onclick="entry(${i})">${r?'تعديل القياس':'تسجيل القياس'}</button>`:''}${d===date()&&!r&&i<4?`<button onclick="launchTimer(${i},${!!t})">${t?'تعديل وقت البداية':i===0?'بدء الصيام':'بدأت الوجبة'}</button>${i>0?`<button onclick="skipHere(${i})">${isSkipped(i)?'إلغاء التخطي':'لم أتناول الوجبة'}</button>`:''}`:''}${d===date()&&!r&&i>=4?`<button onclick="skipHere(${i})">${isSkipped(i)?'إلغاء التخطي':'تخطي القياس'}</button>`:''}${t?`<button onclick="cancel(${i});drawEntryActions()">إلغاء المؤقت</button>${Date.now()>=t.end?`<button onclick="snooze(${i});drawEntryActions()">ذكرني بعد 5 دقائق</button>`:''}`:''}</div></div>`}
 function launchTimer(i,edit){if($('dlg').open)$('dlg').close();start(i,edit)}
 function skipHere(i){skip(i);if($('dlg').open)$('dlg').close()}
@@ -49,7 +49,8 @@ const rememberKey='gm.rememberLogin';let rememberSession=false;try{rememberSessi
 const sessionStorageAdapter={getItem(k){return sessionStorage.getItem(k)??(rememberSession?localStorage.getItem(k):null)},setItem(k,v){if(rememberSession){localStorage.setItem(k,v);sessionStorage.removeItem(k)}else{sessionStorage.setItem(k,v);localStorage.removeItem(k)}},removeItem(k){localStorage.removeItem(k);sessionStorage.removeItem(k)}};
 try{client=window.supabase.createClient('https://fcjoumgclmddbjbcfrdd.supabase.co','sb_publishable_0mfPmZKM2UGL85AUzdPJVw_wgPzusj-',{auth:{storage:sessionStorageAdapter,persistSession:true,autoRefreshToken:true}});client.auth.onAuthStateChange((event,session)=>{if(event==='PASSWORD_RECOVERY'){recovery=true;showApp(false);authMode('reset');return}setTimeout(()=>enterSession(session),0)});$('authMsg').textContent='';}catch(e){$('authMsg').textContent='تعذر الاتصال بخدمة تسجيل الدخول.'}
 
-// Fast OCR: keep the worker warm and return the first usable candidate.
+// Accuracy-first meter OCR: high-resolution images, independent pre-processing,
+// seven-segment cross-checks, and agreement over distinct frames.
 let scanStream=null,scanRun=0,scanWorkerPromise=null,scanValue=null,scanQueue=Promise.resolve();
 function getScanWorker(){
   if(!scanWorkerPromise){
@@ -65,7 +66,8 @@ function getScanWorker(){
       }
       const worker=await Tesseract.createWorker('eng',1);
       try{
-        await worker.setParameters({tessedit_char_whitelist:'0123456789.',tessedit_pageseg_mode:'7'});
+        // Keep the decimal and comma recognizable; never strip them to guess a value.
+        await worker.setParameters({tessedit_char_whitelist:'0123456789.,',tessedit_pageseg_mode:'7'});
         return worker;
       }catch(e){await worker.terminate().catch(()=>{});throw e}
     })();
@@ -92,81 +94,232 @@ $('scanAccept').onclick=()=>{
     $('val').focus();
   }
 };
-function fastScanCandidate(data){
+function scanText(data,minConfidence=85){
   const raw=String(data?.text??'').trim();
-  if(!/^\d{2,3}$/.test(raw))return null;
-  const n=Number(raw);
-  return Number.isFinite(data.confidence)&&data.confidence>=45&&n>=10&&n<=999?n:null;
+  if(!/^[1-9]\d{1,2}$/.test(raw)||!Number.isFinite(data.confidence)||data.confidence<minConfidence)return null;
+  return Number(raw);
 }
-function recognizeFast(worker,canvas,run){
-  // Do not overlap recognize() calls if the scanner is quickly reopened.
-  const job=scanQueue.then(async()=>{
-    if(run!==scanRun)return null;
-    return worker.recognize(canvas);
+function grayFrame(image){
+  const g=new Uint8Array(image.width*image.height),hist=new Uint32Array(256);
+  for(let i=0;i<g.length;i++){
+    const p=i*4,v=Math.round(image.data[p]*.299+image.data[p+1]*.587+image.data[p+2]*.114);
+    g[i]=v;hist[v]++;
+  }
+  function percentile(q){let t=0;for(let i=0;i<256;i++){t+=hist[i];if(t>=g.length*q)return i}return 255}
+  const low=percentile(.02),high=percentile(.98);
+  let sum=0,weight=0,partial=0,best=-1,threshold=(low+high)/2;
+  for(let i=0;i<256;i++)sum+=i*hist[i];
+  for(let i=0;i<256;i++){
+    weight+=hist[i];partial+=i*hist[i];
+    if(!weight||weight===g.length)continue;
+    const d=partial/weight-(sum-partial)/(g.length-weight),score=weight*(g.length-weight)*d*d;
+    if(score>best){best=score;threshold=i}
+  }
+  // Dark digits on a bright screen, or the opposite. Use the border as background.
+  let border=0,n=0,w=image.width,h=image.height;
+  for(let x=0;x<w;x+=Math.max(1,Math.floor(w/100))){border+=g[x]+g[(h-1)*w+x];n+=2}
+  for(let y=0;y<h;y+=Math.max(1,Math.floor(h/100))){border+=g[y*w]+g[y*w+w-1];n+=2}
+  return {g,w,h,low,high,threshold,dark:border/n>threshold};
+}
+const digitSegments=['1111110','0110000','1101101','1111001','0110011','1011011','1011111','1110000','1111111','1111011'];
+function sevenSegmentAt(frame,threshold,dark){
+  const {g,w,h}=frame,mask=new Uint8Array(g.length),cols=new Uint32Array(w),rows=new Uint32Array(h);
+  let pixels=0;
+  for(let y=0;y<h;y++)for(let x=0;x<w;x++){
+    const i=y*w+x;
+    if(dark?g[i]<=threshold:g[i]>threshold){mask[i]=1;cols[x]++;rows[y]++;pixels++}
+  }
+  if(pixels<g.length*.012||pixels>g.length*.48)return null;
+  const cut=Math.max(2,Math.round(h*.035));
+  let runs=[],start=-1;
+  for(let x=0;x<=w;x++){
+    if(x<w&&cols[x]>=cut){if(start<0)start=x}
+    else if(start>=0){runs.push([start,x-1]);start=-1}
+  }
+  // Merge interruptions only a pixel or two wide within one character.
+  const merged=[];
+  for(const r of runs){const prev=merged.at(-1);if(prev&&r[0]-prev[1]<=Math.max(2,Math.round(h*.012)))prev[1]=r[1];else merged.push(r.slice())}
+  const boxes=[];
+  for(const [x0,x1] of merged){
+    let y0=h,y1=-1,count=0;
+    for(let y=0;y<h;y++)for(let x=x0;x<=x1;x++)if(mask[y*w+x]){y0=Math.min(y0,y);y1=Math.max(y1,y);count++}
+    if(count<Math.max(10,h*.04))continue;
+    boxes.push({x0,x1,y0,y1,dw:x1-x0+1,dh:y1-y0+1,count});
+  }
+  if(boxes.length<2||boxes.length>3)return null;
+  const maxH=Math.max(...boxes.map(b=>b.dh)),minY=Math.min(...boxes.map(b=>b.y0)),maxY=Math.max(...boxes.map(b=>b.y1));
+  if(maxH<h*.38||maxH>h*.98||boxes.some(b=>b.dh<maxH*.80||Math.abs(b.y0-minY)>maxH*.16||Math.abs(b.y1-maxY)>maxH*.16))return null;
+  const spans=boxes.at(-1).x1-boxes[0].x0+1;
+  if(spans<w*.20||boxes[0].x0<2||boxes.at(-1).x1>w-3)return null;
+  function density(b,l,t,r,bt){
+    let num=0,total=0;
+    for(let y=Math.floor(b.y0+b.dh*t);y<Math.ceil(b.y0+b.dh*bt);y++)
+      for(let x=Math.floor(b.x0+b.dw*l);x<Math.ceil(b.x0+b.dw*r);x++){
+        if(x<b.x0||x>b.x1||y<b.y0||y>b.y1)continue;
+        total++;num+=mask[y*w+x]
+      }
+    return total?num/total:0;
+  }
+  let result='';
+  for(const b of boxes){
+    const ratio=b.dw/b.dh;
+    if(ratio<.24){
+      if(ratio<.055||density(b,0,.13,1,.43)<.34||density(b,0,.57,1,.87)<.34)return null;
+      result+='1';continue;
+    }
+    if(ratio<.25||ratio>1.03)return null;
+    // a,b,c,d,e,f,g: top, upper-right, lower-right, bottom, lower-left, upper-left, middle
+    const values=[
+      density(b,.27,0,.73,.16),density(b,.76,.17,1,.42),
+      density(b,.76,.58,1,.83),density(b,.27,.84,.73,1),
+      density(b,0,.58,.24,.83),density(b,0,.17,.24,.42),density(b,.27,.42,.73,.58)
+    ];
+    const strength=Math.max(...values);
+    if(strength<.30)return null;
+    const norm=values.map(v=>v/strength);
+    let best=null,runner=-Infinity;
+    for(let d=0;d<10;d++){
+      if(d===1)continue;
+      const pat=digitSegments[d];
+      const score=norm.reduce((s,v,i)=>s+(pat[i]==='1'?v:1-v),0)/7;
+      if(!best||score>best.score){runner=best?.score??-Infinity;best={d,score,pat}}
+      else runner=Math.max(runner,score);
+    }
+    if(!best||best.score<.83||best.score-runner<.075||
+       norm.some((v,i)=>best.pat[i]==='1'?v<.48:v>.37))return null;
+    result+=best.d;
+  }
+  return /^[1-9]\d{1,2}$/.test(result)?Number(result):null;
+}
+function segmentAgreement(frame){
+  if(frame.high-frame.low<38)return null;
+  const shift=Math.max(4,Math.round((frame.high-frame.low)*.06));
+  // Otsu may equal the darkest level; keep the thresholds between the main tones.
+  const mid=Math.min(frame.high-1,Math.max(frame.low+1,frame.threshold));
+  const values=[Math.max(frame.low+1,mid-shift),mid,Math.min(frame.high-1,mid+shift)]
+    .map(t=>sevenSegmentAt(frame,t,frame.dark)).filter(v=>v!==null);
+  return values.length>=2&&values.every(v=>v===values[0])?values[0]:null;
+}
+function makeOCRImage(frame,canvas,binary){
+  // White padding isolates digits and improves recognition at the ROI boundaries.
+  const pad=24,w=frame.w,h=frame.h;
+  canvas.width=w+pad*2;canvas.height=h+pad*2;
+  const ctx=canvas.getContext('2d',{willReadFrequently:true});
+  ctx.fillStyle='#fff';ctx.fillRect(0,0,canvas.width,canvas.height);
+  const image=ctx.createImageData(w,h),range=Math.max(1,frame.high-frame.low);
+  for(let i=0;i<frame.g.length;i++){
+    let v;
+    if(binary){v=(frame.dark?frame.g[i]<=frame.threshold:frame.g[i]>frame.threshold)?0:255}
+    else{v=Math.max(0,Math.min(255,(frame.g[i]-frame.low)/range*255));if(!frame.dark)v=255-v}
+    image.data[i*4]=image.data[i*4+1]=image.data[i*4+2]=v;image.data[i*4+3]=255;
+  }
+  ctx.putImageData(image,pad,pad);
+}
+function recognizeChecked(worker,canvas,run){
+  const job=scanQueue.then(async()=>{if(run!==scanRun)return null;return worker.recognize(canvas)});
+  scanQueue=job.catch(()=>{});return job;
+}
+function newConsensus(){return {value:null,frames:0,segmentFrames:0,strongFrames:0,ocrFrames:0,dualFrames:0}}
+function addScanFrame(prev,a,b,segment){
+  // Reject any contradictory readable result, including decimal notation.
+  const decimal=d=>Number(d?.confidence)>=70&&/[.,]/.test(String(d?.text??''));
+  if(decimal(a)||decimal(b))return newConsensus();
+  const n1=scanText(a),n2=scanText(b),check1=scanText(a,70),check2=scanText(b,70);
+  const checks=[check1,check2,segment].filter(n=>n!==null);
+  if(!checks.length||checks.some(n=>n!==checks[0]))return newConsensus();
+  const dual=n1!==null&&n1===n2;
+  // Accept a frame for the streak only when dual OCR matches or the LCD
+  // decoder sees an unambiguous number. Neither changes the form yet.
+  if(!dual&&segment===null)return newConsensus();
+  const value=dual?n1:segment;
+  const next=prev.value===value?{...prev}:{...newConsensus(),value};
+  next.frames++;
+  if(segment===value)next.segmentFrames++;
+  if(n1===value||n2===value)next.ocrFrames++;
+  if(dual)next.dualFrames++;
+  if(dual&&a.confidence>=90&&b.confidence>=90)next.strongFrames++;
+  return next;
+}
+function consensusReady(state){
+  // Two independent recognizers agree over repeated camera frames.
+  return (state.frames>=3&&state.segmentFrames>=2&&state.dualFrames>=3)||
+         (state.frames>=5&&state.segmentFrames>=5&&state.ocrFrames>=2)||
+         (state.frames>=4&&state.strongFrames>=4);
+}
+function freshVideoFrame(video){
+  return new Promise(resolve=>{
+    // Request a new decoded frame where available; fall back on Safari.
+    let done=false;const finish=()=>{if(!done){done=true;resolve()}};
+    if(typeof video.requestVideoFrameCallback==='function'){video.requestVideoFrameCallback(finish);setTimeout(finish,250)}
+    else setTimeout(finish,100);
   });
-  scanQueue=job.catch(()=>{});
-  return job;
 }
 async function openScan(){
   if(!$('dlg').open)return;
-  stopScan();
-  const run=scanRun;
-  scanValue=null;
-  $('scanAccept').hidden=true;
-  $('scanRetry').hidden=true;
-  $('scanCandidate').textContent='';
+  stopScan();const run=scanRun;scanValue=null;
+  $('scanAccept').hidden=true;$('scanRetry').hidden=true;
+  $('scanCandidate').textContent='';$('scanEvidence').hidden=true;
+  $('scanView').hidden=false;
   $('scanStatus').textContent='جاري تشغيل الكاميرا...';
   if(!$('scanDialog').open)$('scanDialog').showModal();
-  const workerReady=getScanWorker();
-  // Catch early loading errors while permission/video setup is in progress.
-  workerReady.catch(()=>{});
+  const workerReady=getScanWorker();workerReady.catch(()=>{});
   try{
     const stream=await navigator.mediaDevices.getUserMedia({
-      video:{facingMode:{ideal:'environment'},width:{ideal:1280},frameRate:{ideal:30}},audio:false
+      video:{facingMode:{ideal:'environment'},width:{ideal:1920},height:{ideal:1080},frameRate:{ideal:30}},audio:false
     });
     if(run!==scanRun){stream.getTracks().forEach(t=>t.stop());return}
-    scanStream=stream;
-    const video=$('scanVideo');
-    video.srcObject=stream;
-    await video.play();
+    scanStream=stream;const video=$('scanVideo');video.srcObject=stream;
+    const track=stream.getVideoTracks?.()[0];
+    try{if(track?.getCapabilities?.().focusMode?.includes('continuous'))await track.applyConstraints({advanced:[{focusMode:'continuous'}]})}catch{}
     if(run!==scanRun)return;
-    $('scanStatus').textContent='ضع رقم السكر داخل الإطار...';
-    const worker=await workerReady;
-    if(run!==scanRun)return;
-    const canvas=document.createElement('canvas');
-    const ctx=canvas.getContext('2d',{willReadFrequently:true});
-    let attempt=0;
-    while(run===scanRun){
-      if(video.readyState<2||!video.videoWidth||!video.videoHeight){
-        await new Promise(r=>setTimeout(r,32));
+    await video.play();if(run!==scanRun)return;
+    $('scanStatus').textContent='ضع أرقام السكر فقط داخل الإطار وثبّت الهاتف حتى يتحقق القارئ.';
+    const worker=await workerReady;if(run!==scanRun)return;
+    const raw=document.createElement('canvas'),ocr=document.createElement('canvas');
+    const ctx=raw.getContext('2d',{willReadFrequently:true});
+    let state=newConsensus(),attempts=0,start=Date.now();
+    while(run===scanRun&&attempts<14&&Date.now()-start<45000){
+      await freshVideoFrame(video);if(run!==scanRun)return;
+      if(video.readyState<2||!video.videoWidth||!video.videoHeight)continue;
+      const w=video.videoWidth,h=video.videoHeight,roiW=w*.8,roiH=h*.36;
+      const scale=Math.min(1080/roiW,510/roiH,1);
+      const cw=Math.max(1,Math.round(roiW*scale)),ch=Math.max(1,Math.round(roiH*scale));
+      raw.width=cw;raw.height=ch;
+      ctx.drawImage(video,w*.1,h*.32,roiW,roiH,0,0,cw,ch);
+      let frame=grayFrame(ctx.getImageData(0,0,cw,ch));
+      attempts++;
+      if(frame.high-frame.low<38){
+        state=newConsensus();
+        $('scanStatus').textContent='الصورة غير واضحة. حسّن الإضاءة وقرّب الرقم.';
         continue;
       }
-      const w=video.videoWidth,h=video.videoHeight,roiW=w*.8,roiH=h*.36;
-      const scale=Math.min(480/roiW,280/roiH,1);
-      const cw=Math.max(1,Math.round(roiW*scale)),ch=Math.max(1,Math.round(roiH*scale));
-      if(canvas.width!==cw||canvas.height!==ch){canvas.width=cw;canvas.height=ch}
-      ctx.filter=['grayscale(1) contrast(1.5)','grayscale(1) contrast(2.5)','grayscale(1) invert(1) contrast(2)'][attempt++%3];
-      ctx.drawImage(video,w*.1,h*.32,roiW,roiH,0,0,cw,ch);
-      const result=await recognizeFast(worker,canvas,run);
-      if(run!==scanRun)return;
-      const n=fastScanCandidate(result?.data);
-      if(n!==null){
-        scanValue=n;
-        $('scanCandidate').textContent=n+' mg/dL';
-        $('scanStatus').textContent='قراءة مبدئية. تأكد من تطابقها مع شاشة الجهاز.';
-        $('scanAccept').hidden=false;
-        $('scanRetry').hidden=false;
-        stopScan();
-        return;
+      const seg=segmentAgreement(frame);
+      makeOCRImage(frame,ocr,false);
+      const a=await recognizeChecked(worker,ocr,run);if(run!==scanRun)return;
+      makeOCRImage(frame,ocr,true);
+      const b=await recognizeChecked(worker,ocr,run);if(run!==scanRun)return;
+      state=addScanFrame(state,a?.data,b?.data,seg);
+      if(consensusReady(state)){
+        // Show the captured evidence as well as the uncommitted candidate.
+        $('scanEvidence').src=raw.toDataURL('image/jpeg',.94);
+        $('scanEvidence').hidden=false;$('scanView').hidden=true;
+        scanValue=state.value;
+        $('scanCandidate').textContent=scanValue+' mg/dL';
+        $('scanStatus').textContent='تطابقت القراءات. قارن الرقم بالصورة وبجهاز السكر قبل التأكيد.';
+        $('scanAccept').hidden=false;$('scanRetry').hidden=false;
+        stopScan();return;
       }
-      $('scanStatus').textContent='قرّب رقم السكر داخل الإطار وتجنب انعكاس الضوء.';
-      // Retry immediately on the next frame, without a fixed verification delay.
-      await new Promise(r=>requestAnimationFrame(r));
+      $('scanStatus').textContent=state.frames?
+        'جاري التحقق من ثبات الرقم… ('+state.frames+' لقطات متطابقة)':
+        'لم تتطابق القراءات بعد. ثبّت الهاتف واجعل الأرقام واضحة داخل الإطار.';
+    }
+    if(run===scanRun){
+      stopScan();$('scanStatus').textContent='لم يتم التحقق من القراءة بدرجة كافية. أعد المسح أو أدخل الرقم يدويًا.';
+      $('scanRetry').hidden=false;
     }
   }catch(e){
     if(run===scanRun){
-      stopScan();
-      $('scanStatus').textContent='تعذر المسح. أعد المحاولة أو استخدم الإدخال اليدوي.';
+      stopScan();$('scanStatus').textContent='تعذر المسح. أعد المحاولة أو استخدم الإدخال اليدوي.';
       $('scanRetry').hidden=false;
     }
   }
